@@ -71,7 +71,7 @@ export const profileConfig: ProfileConfig = {
 			url: "https://store.steampowered.com",
 		},
 		*/
-		/*
+		
 		{
 			name: "Luogu",
 			icon: "fa6-brands:luogu",
@@ -82,6 +82,7 @@ export const profileConfig: ProfileConfig = {
 			icon: "fa6-brands:atcoder",
 			url: "https://atcoder.jp/users/Swordfishqwq",
 		},
+		/*
 		{
 			name: "Codeforces",
 			icon: "fa6-brands:codeforces",
