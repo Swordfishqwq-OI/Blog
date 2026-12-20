@@ -78,13 +78,13 @@ export const profileConfig: ProfileConfig = {
 			url: "https://www.luogu.com.cn/user/1643757",
 		},
 		*/
-		///*
+		/*
 		{
 			name: "AtCoder",
 			icon: "thesvg-color:atcoder",
 			url: "https://atcoder.jp/users/Swordfishqwq",
 		},
-		//*/
+		*/
 		/*
 		{
 			name: "Codeforces",
