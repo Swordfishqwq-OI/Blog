@@ -71,17 +71,20 @@ export const profileConfig: ProfileConfig = {
 			url: "https://store.steampowered.com",
 		},
 		*/
-		
+		/*
 		{
 			name: "Luogu",
 			icon: "fa6-brands:luogu",
 			url: "https://www.luogu.com.cn/user/1643757",
 		},
+		*/
+		///*
 		{
 			name: "AtCoder",
-			icon: "fa6-brands:atcoder",
+			icon: "thesvg-color:atcoder",
 			url: "https://atcoder.jp/users/Swordfishqwq",
 		},
+		//*/
 		/*
 		{
 			name: "Codeforces",
