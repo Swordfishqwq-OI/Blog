@@ -72,6 +72,21 @@ export const profileConfig: ProfileConfig = {
 		},
 		*/
 		{
+			name: "Luogu",
+			icon: "thesvg-color:luogu",
+			url: "https://www.luogu.com.cn/user/1643757",
+		},
+		{
+			name: "AtCoder",
+			icon: "thesvg-color:atcoder",
+			url: "https://atcoder.jp/users/Swordfishqwq",
+		},
+		{
+			name: "Codeforces",
+			icon: "simple-icons:codeforces",
+			url: "https://codeforces.com/profile/Swordfishqwq",
+		},
+		{
 			name: "GitHub",
 			icon: "fa6-brands:github",
 			url: "https://github.com/Swordfishqwq-OI",
