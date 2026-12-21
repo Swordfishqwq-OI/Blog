@@ -1,3 +1,11 @@
+---
+title: CSP-JS 2026 游记
+published: 2026-12-21
+tags: [游记]
+category: OI
+draft: false
+---
+
 > 原文写于 2026-11-01
 
 我能在思维为滚木的情况下做出 S T1 吗，这真的可能吗，这真的能被做到吗
